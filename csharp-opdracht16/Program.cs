@@ -4,7 +4,40 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Kies getal 1 ");
+            double getal1 = double.Parse(Console.ReadLine());
+            Console.WriteLine("Kies getal 2 ");
+            double getal2 = double.Parse(Console.ReadLine());
+            Console.WriteLine("wat wil je met deze twee getallen doen? \n 1 = optellen en aftrekken \n 2 = optellen en vermenigvuldigen \n 3 = optellen en delen ");
+
+            int keuze;
+
+            while (!int.TryParse(Console.ReadLine(), out keuze))
+                            {
+                Console.WriteLine("ongeldig invoer, voer een getal in van 1 tot 3");
+
+
+            }
+
+            switch(keuze)
+            {
+                case 1:
+                    Console.WriteLine($"{getal1} + {getal2} = {getal1 + getal2}");
+                    Console.WriteLine($"{getal1} - {getal2} = {getal1 - getal2}");
+                    break;
+
+                case 2:
+                    Console.WriteLine($"{getal1} + {getal2} = {getal1 + getal2}");
+                    Console.WriteLine($"{getal1} * {getal2} = {getal1 * getal2}");
+                    break;
+
+                case 3:
+                    Console.WriteLine($"{getal1} + {getal2} = {getal1 + getal2}");
+                    Console.WriteLine($"{getal1} / {getal2} = {getal1 / getal2}");
+                    break;
+
+            }
+
         }
     }
 }
